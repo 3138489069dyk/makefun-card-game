@@ -1,8 +1,8 @@
 # Ember Duel 🔥💧🍃
 
 [![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Play offline](https://img.shields.io/badge/play-offline%20in%20browser-orange.svg)](game/index.html)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/3138489069dyk/makefun-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/3138489069dyk/makefun-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
 
 An original elemental card duel against **Vex**, a rival who telegraphs its
 intent every round. Fire beats Leaf, Leaf beats Water, Water beats Fire —
